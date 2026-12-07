@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://rocio-palma-web.vercel.app/sitemap.xml

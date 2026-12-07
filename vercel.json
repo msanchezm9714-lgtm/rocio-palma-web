@@ -1,0 +1,135 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "echo \"sitio estatico\"",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/_not-found/__next._full.txt",
+      "destination": "/_not-found.__next._full.txt"
+    },
+    {
+      "source": "/_not-found/__next._index.txt",
+      "destination": "/_not-found.__next._index.txt"
+    },
+    {
+      "source": "/_not-found/__next._not-found.__PAGE__.txt",
+      "destination": "/_not-found.__next._not-found.__PAGE__.txt"
+    },
+    {
+      "source": "/_not-found/__next._tree.txt",
+      "destination": "/_not-found.__next._tree.txt"
+    },
+    {
+      "source": "/contacto/__next._full.txt",
+      "destination": "/contacto.__next._full.txt"
+    },
+    {
+      "source": "/contacto/__next._index.txt",
+      "destination": "/contacto.__next._index.txt"
+    },
+    {
+      "source": "/contacto/__next._tree.txt",
+      "destination": "/contacto.__next._tree.txt"
+    },
+    {
+      "source": "/contacto/__next.contacto.__PAGE__.txt",
+      "destination": "/contacto.__next.contacto.__PAGE__.txt"
+    },
+    {
+      "source": "/formacion/__next._full.txt",
+      "destination": "/formacion.__next._full.txt"
+    },
+    {
+      "source": "/formacion/__next._index.txt",
+      "destination": "/formacion.__next._index.txt"
+    },
+    {
+      "source": "/formacion/__next._tree.txt",
+      "destination": "/formacion.__next._tree.txt"
+    },
+    {
+      "source": "/formacion/__next.formacion.__PAGE__.txt",
+      "destination": "/formacion.__next.formacion.__PAGE__.txt"
+    },
+    {
+      "source": "/proximas-fechas/__next._full.txt",
+      "destination": "/proximas-fechas.__next._full.txt"
+    },
+    {
+      "source": "/proximas-fechas/__next._index.txt",
+      "destination": "/proximas-fechas.__next._index.txt"
+    },
+    {
+      "source": "/proximas-fechas/__next._tree.txt",
+      "destination": "/proximas-fechas.__next._tree.txt"
+    },
+    {
+      "source": "/proximas-fechas/__next.proximas-fechas.__PAGE__.txt",
+      "destination": "/proximas-fechas.__next.proximas-fechas.__PAGE__.txt"
+    },
+    {
+      "source": "/rocio-palma/__next._full.txt",
+      "destination": "/rocio-palma.__next._full.txt"
+    },
+    {
+      "source": "/rocio-palma/__next._index.txt",
+      "destination": "/rocio-palma.__next._index.txt"
+    },
+    {
+      "source": "/rocio-palma/__next._tree.txt",
+      "destination": "/rocio-palma.__next._tree.txt"
+    },
+    {
+      "source": "/rocio-palma/__next.rocio-palma.__PAGE__.txt",
+      "destination": "/rocio-palma.__next.rocio-palma.__PAGE__.txt"
+    },
+    {
+      "source": "/_next/static/1NIdF0LTsHWcPnxNgxu8x/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/_next/static/chunks/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/_next/static/media/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/images/editorial/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/images/logo/:file",
+      "destination": "/:file"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.(js|css|woff2?|jpg|png)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
