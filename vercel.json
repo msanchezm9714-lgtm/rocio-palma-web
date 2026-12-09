@@ -88,7 +88,7 @@
       "destination": "/rocio-palma.__next.rocio-palma.__PAGE__.txt"
     },
     {
-      "source": "/_next/static/K0XgMnIEiB8eL_Oy7IMHq/:file",
+      "source": "/_next/static/WVRQPUG5c1e6gVQVZP7bq/:file",
       "destination": "/:file"
     },
     {
@@ -101,6 +101,10 @@
     },
     {
       "source": "/images/editorial/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/images/hoteles/:file",
       "destination": "/:file"
     },
     {
