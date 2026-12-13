@@ -8,28 +8,12 @@
   "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/_not-found/__next._full.txt",
-      "destination": "/_not-found.__next._full.txt"
-    },
-    {
-      "source": "/_not-found/__next._index.txt",
-      "destination": "/_not-found.__next._index.txt"
-    },
-    {
       "source": "/_not-found/__next._not-found.__PAGE__.txt",
       "destination": "/_not-found.__next._not-found.__PAGE__.txt"
     },
     {
       "source": "/_not-found/__next._tree.txt",
       "destination": "/_not-found.__next._tree.txt"
-    },
-    {
-      "source": "/contacto/__next._full.txt",
-      "destination": "/contacto.__next._full.txt"
-    },
-    {
-      "source": "/contacto/__next._index.txt",
-      "destination": "/contacto.__next._index.txt"
     },
     {
       "source": "/contacto/__next._tree.txt",
@@ -40,28 +24,12 @@
       "destination": "/contacto.__next.contacto.__PAGE__.txt"
     },
     {
-      "source": "/formacion/__next._full.txt",
-      "destination": "/formacion.__next._full.txt"
-    },
-    {
-      "source": "/formacion/__next._index.txt",
-      "destination": "/formacion.__next._index.txt"
-    },
-    {
       "source": "/formacion/__next._tree.txt",
       "destination": "/formacion.__next._tree.txt"
     },
     {
       "source": "/formacion/__next.formacion.__PAGE__.txt",
       "destination": "/formacion.__next.formacion.__PAGE__.txt"
-    },
-    {
-      "source": "/proximas-fechas/__next._full.txt",
-      "destination": "/proximas-fechas.__next._full.txt"
-    },
-    {
-      "source": "/proximas-fechas/__next._index.txt",
-      "destination": "/proximas-fechas.__next._index.txt"
     },
     {
       "source": "/proximas-fechas/__next._tree.txt",
@@ -72,14 +40,6 @@
       "destination": "/proximas-fechas.__next.proximas-fechas.__PAGE__.txt"
     },
     {
-      "source": "/rocio-palma/__next._full.txt",
-      "destination": "/rocio-palma.__next._full.txt"
-    },
-    {
-      "source": "/rocio-palma/__next._index.txt",
-      "destination": "/rocio-palma.__next._index.txt"
-    },
-    {
       "source": "/rocio-palma/__next._tree.txt",
       "destination": "/rocio-palma.__next._tree.txt"
     },
@@ -88,7 +48,7 @@
       "destination": "/rocio-palma.__next.rocio-palma.__PAGE__.txt"
     },
     {
-      "source": "/_next/static/SmHKqx7z8oXqcReK_1_sz/:file",
+      "source": "/_next/static/RMPnLSsFOk36ReMRbINhe/:file",
       "destination": "/:file"
     },
     {
@@ -132,6 +92,18 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
         }
       ]
     }
