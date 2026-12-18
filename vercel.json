@@ -32,6 +32,14 @@
       "destination": "/formacion.__next.formacion.__PAGE__.txt"
     },
     {
+      "source": "/hoteles/__next._tree.txt",
+      "destination": "/hoteles.__next._tree.txt"
+    },
+    {
+      "source": "/hoteles/__next.hoteles.__PAGE__.txt",
+      "destination": "/hoteles.__next.hoteles.__PAGE__.txt"
+    },
+    {
       "source": "/proximas-fechas/__next._tree.txt",
       "destination": "/proximas-fechas.__next._tree.txt"
     },
@@ -48,7 +56,7 @@
       "destination": "/rocio-palma.__next.rocio-palma.__PAGE__.txt"
     },
     {
-      "source": "/_next/static/RMPnLSsFOk36ReMRbINhe/:file",
+      "source": "/_next/static/7MlY-jfwCb4GfpTY8M5cQ/:file",
       "destination": "/:file"
     },
     {
